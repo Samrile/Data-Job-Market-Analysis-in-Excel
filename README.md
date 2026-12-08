@@ -2,8 +2,6 @@
 
 An end-to-end Excel project analyzing a full year of data-related job postings (salary, skills, location, and hiring trends) using **Power Query, Power Pivot, DAX, PivotTables, and advanced formulas**.
 
-![Dashboard](screenshots/dashboard.png)
-
 ## Project Objective
 
 This project addresses the following questions for aspiring data professionals:
@@ -18,8 +16,7 @@ This project addresses the following questions for aspiring data professionals:
 
 | Item | Detail |
 |---|---|
-| Source | [Add YouTube channel name and dataset link] |
-| Period | January to December [add year] |
+| Period | January to December [2023] |
 | Size | Approximately 32,700 job postings after combining all months |
 | Currency | USD |
 | Raw files | 12 monthly files |
@@ -58,15 +55,21 @@ This project addresses the following questions for aspiring data professionals:
 - Classified each title into **Low, Medium, High, or Premium** salary bands using quartile thresholds and nested IFS.
 - [Add finding: which titles fall into the Premium and Low bands.]
 
+![Data Model](screenshots/Excel_1.png)
+
 ### 3. Monthly hiring trend
 
 - Postings begin the year at a moderate level, decline slightly until May, rise sharply in June and July, and **peak in August**.
 - Demand then declines gradually, with **November the quietest month**.
 
+![Monthly Hiring Trend](screenshots/Excel_Months.png)
+
 ### 4. Yearly versus hourly salary (Power Pivot)
 
 - Compared average yearly salary with hourly salary converted to a yearly basis, for every job title.
 - A KPI card shows that yearly-rate salaries exceed hourly-rate salaries (annualized) by approximately **USD 24,000**.
+
+![Monthly Hiring Trend](screenshots/Excel_YH.png)
 
 ### 5. Skills versus salary (DAX)
 
@@ -74,10 +77,14 @@ This project addresses the following questions for aspiring data professionals:
 - Overall, **salary tends to increase as the number of required skills increases**.
 - **Exception:** Data Scientist and Senior Data Scientist roles command higher salaries with fewer required skills (about 5 on average), whereas Data Engineer roles require about 7 to 8 skills on average.
 
+![Skills versus salary (DAX)](screenshots/Excel_SJR.png)
+
 ### 6. Top skills
 
 - Ranked skills by number of postings, with slicers for job title and country.
 - The leading skills change considerably by role and country, but **SQL, Python, and Excel consistently appear in the top 10**.
+
+![Top skills](screenshots/Excel_skill_count.png)
 
 ## Workbook Structure
 
@@ -121,4 +128,5 @@ Dataset provided by [Luke Barousse].
 
 **Samrile**
 GitHub: [github.com/Samrile](https://github.com/Samrile)
+
 LinkedIn: [(https://www.linkedin.com/in/sam-khair/)]
