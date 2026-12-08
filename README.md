@@ -107,10 +107,11 @@ This project addresses the following questions for aspiring data professionals:
 ├── Job_Market_Analysis.xlsx
 ├── data/
 └── screenshots/
-    ├── dashboard.png
-    ├── data_model.png
-    ├── salary_bands.png
-    └── skills_vs_salary.png
+    ├── Excel_1.png
+    ├── Excel_Months.png
+    ├── Excel_YH.png
+    ├── Excel_SJR.png
+    └── Excel_skill_count.png
 ```
 
 ## Usage
